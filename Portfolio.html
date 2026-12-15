@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> Portfolio </title>
+<meta name="description" content=" My Portfolio">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <header class="side">
+    <div>
+      <p class="brand">Portfolio</p>
+      <nav aria-label="Main navigation">
+        <a href="#profile">Profile</a>
+        <a href="#education">Education</a>
+        <a href="#about">About me</a>
+        <a href="#languages">Languages</a>
+        <a href="#tools">Tools</a>
+        <a href="#dreams">Dreams</a>
+      </nav>
+    </div>
+    <small>&copy; <span id="year">2026</span> Nyan </small>
+  </header>
+
+  <main>
+    <section id="top" class="hero">
+      <!-- Replace photo.svg with your own photo, e.g. photo.jpg -->
+      <img class="photo" src="photo.png" alt="Portrait of Nyan" width="200" height="200">
+      <div>
+        <h1> Nyan </h1>
+        <p class="role"> Programmer </p>
+        <p class="intro"> Explorer</p>
+      </div>
+    </section>
+
+    <section id="profile">
+     <h2>Profile</h2>
+      <ul class="profile-list">
+        <li><span class="label">Name</span><span class="value">Nyan</span></li>
+        <li><span class="label">Age</span><span class="value">20</span></li>
+        <li><span class="label">Hobby</span><span class="value">Exploration<br>PC building</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="edu">
+        <li>
+          <span class="years">2025 – Present</span>
+          <div><strong> 京都デザイン＆テクノロジー専門学校 </strong><br> Vocational school </div>
+        </li>
+        <li>
+          <span class="years">2023 – 2025</span>
+          <div><strong> MANABI 外語学院 </strong><br> Japanese language school </div>
+        </li>
+        <li>
+          <span class="years">2020 – 2023</span>
+          <div><strong> SMA Trinitas </strong><br> Senior high school </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <ul class="tags">
+        <li> learner </li>
+        <li> Detail </li>
+        <li> Problem solver </li>
+        <li> Team player </li>
+        <li> Multilingual</li>
+      </ul>
+    </section>
+
+    <section id="languages">
+      <h2>Programming languages</h2>
+      <ul class="rating" aria-label="Skill level from 0 to 5">
+        <li class="scale" aria-hidden="true"></li>
+        <li data-level="5"><span class="lang">Python</span></li>
+        <li data-level="4"><span class="lang">C++</span></li>
+        <li data-level="4"><span class="lang">C#</span></li>
+        <li data-level="3"><span class="lang">C</span></li>
+        <li data-level="3"><span class="lang">HTML / CSS</span></li>
+        <li data-level="2"><span class="lang">Java</span></li>
+        <li data-level="2"><span class="lang">JavaScript</span></li>
+        <li data-level="2"><span class="lang">Rust</span></li>
+        <li data-level="1"><span class="lang">SQL</span></li>
+        <li data-level="1"><span class="lang">HLSL</span></li>
+        <li data-level="1"><span class="lang">Assembly</span></li>
+    
+      </ul>
+    </section>
+
+    <section id="tools">
+  <h2>Tools</h2>
+  <div class="tool-grid">
+
+    <div class="tool-group">
+      <h3>Game engines</h3>
+      <ul>
+        <li>Unity</li>
+        <li>Unreal Engine</li>
+        <li>Godot Engine</li>
+      </ul>
+    </div>
+
+    <div class="tool-group">
+      <h3>2D &amp; design</h3>
+      <ul>
+        <li>Photoshop</li>
+        <li>Illustrator</li>
+        <li>Clip Studio Paint</li>
+        <li>Figma</li>
+        <li>Live2D Cubism</li>
+        <li>Aseprite</li>
+        <li>Spine</li>
+      </ul>
+    </div>
+
+    <div class="tool-group">
+      <h3>3D</h3>
+      <ul>
+        <li>Blender</li>
+        <li>Maya</li>
+        <li>Substance Painter</li>
+        <li>MotionBuilder</li>
+        <li>VRoid Studio</li>
+      </ul>
+    </div>
+
+    <div class="tool-group">
+      <h3>Code &amp; version control</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>GitHub</li>
+      </ul>
+    </div>
+
+    <div class="tool-group">
+      <h3>Recording &amp; streaming</h3>
+      <ul>
+        <li>OBS Studio</li>
+      </ul>
+    </div>
+
+    <div class="tool-group">
+      <h3>Management &amp; publishing</h3>
+      <ul>
+        <li>Trello</li>
+        <li>itch.io</li>
+        <li>Steamworks</li>
+      </ul>
+    </div>
+
+    <div class="tool-group">
+      <h3>Office</h3>
+      <ul>
+        <li>Microsoft Word</li>
+        <li>Microsoft PowerPoint</li>
+        <li>Microsoft Excel</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+    <section id="dreams">
+      <h2>My dreams</h2>
+      <ul class="dreams">
+        <li>Become a professional programmer</li>
+        <li>Release my own game or app to the public</li>
+        <li>Keep learning and share what I know with others</li>
+      </ul>
+    </section>
+  </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
